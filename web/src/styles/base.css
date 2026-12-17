@@ -202,7 +202,7 @@ html[lang='fa'] h4 {
 }
 
 .btn--primary:hover {
-  background: var(--accent);
+  background: var(--accent-soft);
   color: var(--accent-ink);
 }
 
@@ -522,7 +522,7 @@ html[lang='fa'] .badge {
 }
 
 .brand__accent {
-  color: var(--accent);
+  color: var(--muted);
 }
 
 .hdr__nav {
@@ -709,7 +709,7 @@ html[lang='fa'] .badge {
 }
 
 .footer__wordmark span {
-  color: var(--accent);
+  color: var(--muted);
 }
 
 .footer__tagline {
