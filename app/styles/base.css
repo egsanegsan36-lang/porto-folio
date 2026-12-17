@@ -25,6 +25,7 @@
 
   --font-display: 'Inter Tight', 'Helvetica Neue', Arial, sans-serif;
   --font-body: 'Inter Tight', 'Helvetica Neue', Arial, sans-serif;
+  --font-serif: 'Instrument Serif', 'Iowan Old Style', Georgia, 'Times New Roman', serif;
 
   --step--1: clamp(0.78rem, 0.74rem + 0.18vw, 0.875rem);
   --step-0: clamp(0.95rem, 0.9rem + 0.25vw, 1.0625rem);
@@ -77,6 +78,7 @@ html {
 html[lang='fa'] {
   --font-display: 'Vazirmatn', 'Segoe UI', Tahoma, sans-serif;
   --font-body: 'Vazirmatn', 'Segoe UI', Tahoma, sans-serif;
+  --font-serif: 'Vazirmatn', 'Segoe UI', Tahoma, sans-serif;
 }
 
 body {

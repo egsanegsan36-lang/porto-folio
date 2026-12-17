@@ -26,7 +26,7 @@ export default async function ProjectsPage({ params }: { params: Promise<{ local
 
   return (
     <>
-      <header className="page-hero">
+      <header className="page-hero page-hero--work">
         <span className="page-hero__ghost" aria-hidden="true">
           {locale === 'fa' ? 'کارها' : 'WORK'}
         </span>

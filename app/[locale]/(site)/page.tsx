@@ -10,7 +10,6 @@ import Services from '@/components/Services';
 import Testimonials from '@/components/Testimonials';
 import ContactSection from '@/components/ContactSection';
 import ProjectsShowcase from '@/components/ProjectsShowcase';
-import SectionHead from '@/components/SectionHead';
 import { listExperiences, listProjects, listTestimonials, getSettings } from '@/lib/data';
 import { getDict, bi, isLocale } from '@/lib/i18n';
 import { href, SITE } from '@/lib/site';
@@ -72,23 +71,19 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
 
       <section className="section" id="projects" aria-labelledby="projects-title">
         <div className="shell">
-          <SectionHead
-            index="03"
-            label={t.projects.label}
-            title={t.projects.heading}
-            lead={t.projects.lead}
-            id="projects-title"
-          />
-          <ProjectsShowcase locale={locale} projects={projects} limit={6} />
-          <div className="projects__note">{t.projects.demoNote}: {t.projects.lead}</div>
-          <div style={{ marginBlockStart: '2rem' }}>
-            <Link href={href(locale, '/projects')} className="btn btn--outline">
+          <div className="work__head">
+            <div>
+              <p className="work__eyebrow">{t.projects.label}</p>
+              <h2 className="work__title" id="projects-title">
+                {t.projects.heading}
+              </h2>
+            </div>
+            <Link href={href(locale, '/projects')} className="work__all">
               {t.ui.viewAll}
-              <span className="arrow" aria-hidden="true">
-                →
-              </span>
+              <span aria-hidden="true">→</span>
             </Link>
           </div>
+          <ProjectsShowcase locale={locale} projects={projects} limit={4} showFilters={false} />
         </div>
       </section>
 
