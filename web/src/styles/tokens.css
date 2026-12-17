@@ -1,0 +1,190 @@
+/* ------------------------------------------------------------------ fonts */
+/* Self-hosted so the site stays fast and identical offline / behind proxies. */
+
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url('/fonts/inter-latin-300-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/fonts/inter-latin-400-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('/fonts/inter-latin-500-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('/fonts/inter-latin-600-normal.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Syne';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('/fonts/syne-latin-600-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Syne';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('/fonts/syne-latin-700-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Syne';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url('/fonts/syne-latin-800-normal.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Vazirmatn';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/fonts/vazirmatn-arabic-400-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Vazirmatn';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('/fonts/vazirmatn-arabic-500-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Vazirmatn';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('/fonts/vazirmatn-arabic-600-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Vazirmatn';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('/fonts/vazirmatn-arabic-700-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Vazirmatn';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url('/fonts/vazirmatn-arabic-800-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Vazirmatn';
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url('/fonts/vazirmatn-arabic-900-normal.woff2') format('woff2');
+}
+
+/* ----------------------------------------------------------------- tokens */
+
+:root {
+  --font-display: 'Syne', 'Inter', system-ui, sans-serif;
+  --font-body: 'Inter', 'Vazirmatn', system-ui, sans-serif;
+  --font-fa: 'Vazirmatn', 'Inter', system-ui, sans-serif;
+
+  --shell: 1240px;
+  --gutter: clamp(20px, 5vw, 64px);
+  --radius-sm: 12px;
+  --radius: 18px;
+  --radius-lg: 26px;
+
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-soft: cubic-bezier(0.22, 0.61, 0.36, 1);
+
+  --step--1: 0.8125rem;
+  --step-0: 1.0625rem;
+  --step-1: clamp(1.1rem, 1.02rem + 0.4vw, 1.3rem);
+  --step-2: clamp(1.35rem, 1.15rem + 0.9vw, 1.9rem);
+  --step-3: clamp(1.8rem, 1.4rem + 1.9vw, 2.9rem);
+  --step-4: clamp(2.2rem, 1.5rem + 3.4vw, 4.2rem);
+  --display: clamp(3.4rem, 12.5vw, 10rem);
+
+  --hdr-h: 76px;
+  --section-y: clamp(72px, 9vw, 132px);
+}
+
+html[lang='fa'] {
+  --font-display: var(--font-fa);
+  --font-body: var(--font-fa);
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #080808;
+  --bg-soft: #0b0b0c;
+  --surface: #101011;
+  --surface-2: #191919;
+  --ink: #f5f5f5;
+  --ink-2: #d4d4d4;
+  --muted: #999999;
+  --line: rgba(255, 255, 255, 0.09);
+  --line-2: rgba(255, 255, 255, 0.18);
+  --accent: #f5f5f5;
+  --accent-soft: #d4d4d4;
+  --accent-ink: #080808;
+  --card-bg: linear-gradient(180deg, rgba(255, 255, 255, 0.055) 0%, rgba(255, 255, 255, 0.012) 100%);
+  --card-border: rgba(255, 255, 255, 0.09);
+  --card-shadow: 0 40px 90px -60px rgba(0, 0, 0, 0.95);
+  --glass: rgba(10, 10, 11, 0.7);
+  --glow-1: rgba(255, 255, 255, 0.05);
+  --glow-2: rgba(255, 255, 255, 0.05);
+  --plate: linear-gradient(160deg, #17171a 0%, #08080a 70%);
+  --field-bg: rgba(255, 255, 255, 0.03);
+  --on-art: #f5f5f5;
+}
+
+[data-theme='light'] {
+  color-scheme: light;
+  --bg: #f5f4f1;
+  --bg-soft: #efece7;
+  --surface: #ffffff;
+  --surface-2: #faf9f7;
+  --ink: #151515;
+  --ink-2: #2f2f2f;
+  --muted: #686868;
+  --line: #e5e2de;
+  --line-2: #d8d3cc;
+  --accent: #151515;
+  --accent-soft: #2f2f2f;
+  --accent-ink: #ffffff;
+  --card-bg: linear-gradient(180deg, #ffffff 0%, #fbfaf8 100%);
+  --card-border: #e7e3dd;
+  --card-shadow: 0 26px 60px -46px rgba(35, 28, 20, 0.4);
+  --glass: rgba(245, 244, 241, 0.78);
+  --glow-1: rgba(21, 21, 21, 0.04);
+  --glow-2: rgba(255, 255, 255, 0.9);
+  --plate: linear-gradient(160deg, #ffffff 0%, #ece7e0 75%);
+  --field-bg: #ffffff;
+  --on-art: #f5f5f5;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}

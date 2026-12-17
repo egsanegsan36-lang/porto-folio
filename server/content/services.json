@@ -1,0 +1,56 @@
+[
+  {
+    "id": "sv-1",
+    "icon": "layout",
+    "title": { "fa": "طراحی وب‌سایت", "en": "Website Design" },
+    "text": {
+      "fa": "طراحی صفحه‌هایی با ساختار روشن، تایپوگرافی دقیق و فضای کافی برای نفس کشیدن محتوا.",
+      "en": "Pages with a clear structure, careful typography and enough room for the content to breathe."
+    }
+  },
+  {
+    "id": "sv-2",
+    "icon": "wordpress",
+    "title": { "fa": "سایت وردپرسی", "en": "WordPress Website Development" },
+    "text": {
+      "fa": "ساخت سایت با وردپرس و المنتور؛ قابل ویرایش، قابل نگهداری و مناسب رشد بعدی.",
+      "en": "WordPress and Elementor builds that stay editable, maintainable and ready to grow."
+    }
+  },
+  {
+    "id": "sv-3",
+    "icon": "code",
+    "title": { "fa": "فرانت‌اند واکنش‌گرا", "en": "Responsive Frontend Development" },
+    "text": {
+      "fa": "پیاده‌سازی رابط با HTML، CSS و JavaScript، با چیدمان‌هایی که در هر اندازه صفحه درست کار می‌کنند.",
+      "en": "Interfaces built with HTML, CSS and JavaScript, with layouts that hold at every screen size."
+    }
+  },
+  {
+    "id": "sv-4",
+    "icon": "pen",
+    "title": { "fa": "طراحی رابط و تجربه کاربری", "en": "UI/UX Design" },
+    "text": {
+      "fa": "وایرفریم، ساخت رابط در فیگما و آزمودن مسیرهایی که کاربر باید طی کند.",
+      "en": "Wireframes, interfaces in Figma, and testing the paths a visitor has to walk."
+    }
+  },
+  {
+    "id": "sv-5",
+    "icon": "spark",
+    "title": { "fa": "طراحی لندینگ‌پیج", "en": "Landing Page Design" },
+    "text": {
+      "fa": "یک صفحه، یک هدف: رساندن پیام اصلی و هدایت مخاطب به یک اقدام مشخص.",
+      "en": "One page, one goal: delivering the main message and guiding the visitor to a single action."
+    }
+  },
+  {
+    "id": "sv-6",
+    "icon": "ai",
+    "title": { "fa": "راهکارهای دیجیتال با کمک هوش مصنوعی", "en": "AI-Assisted Digital Solutions" },
+    "text": {
+      "fa": "استفاده از ابزارهای هوش مصنوعی برای سریع‌تر فکر کردن، نوشتن و ساختن — با بازبینی انسانی.",
+      "en": "Using AI tools to think, write and build faster — always with human review."
+    }
+  }
+]

@@ -1,0 +1,87 @@
+{
+  "wordmark": "EHSAN RAHRO",
+  "name": { "fa": "احسان راهرو", "en": "Ehsan Rahro" },
+  "nameParts": { "fa": ["احسان", "راهرو"], "en": ["EHSAN", "RAHRO"] },
+  "age": 21,
+  "since": { "fa": "از ۱۲ سالگی", "en": "Since age 12" },
+  "role": {
+    "fa": "طراح وب و علاقه‌مند به فناوری",
+    "en": "Web Designer & Technology Enthusiast"
+  },
+  "headline": {
+    "fa": "سلام، من احسان راهرو هستم.",
+    "en": "Hello, I'm Ehsan Rahro."
+  },
+  "brandStatement": {
+    "fa": "تبدیل کنجکاوی به تجربه‌های دیجیتال",
+    "en": "Turning Curiosity Into Digital Experiences."
+  },
+  "supporting": {
+    "fa": "تجربه‌های دیجیتال مدرن طراحی و توسعه می‌دهم، فناوری‌های جدید را کشف می‌کنم و ایده‌های خلاقانه را به محصولات کاربردی تبدیل می‌کنم.",
+    "en": "I design and build modern digital experiences, explore emerging technologies, and turn creative ideas into functional products."
+  },
+  "status": {
+    "fa": "آماده همکاری",
+    "en": "Available for collaboration"
+  },
+  "about": {
+    "fa": [
+      "از دوازده سالگی در حال کشف و کار با فناوری بوده‌ام. مسیرم با کنجکاوی درباره کامپیوترها شروع شد و کم‌کم به طراحی وب، برنامه‌نویسی، هوش مصنوعی و تجربه‌های دیجیتال رسید.",
+      "از یادگیری، آزمایش کردن، ساختن پروژه‌های خلاقانه و تبدیل ایده به محصولی کاربردی لذت می‌برم.",
+      "هدفم این است که به‌صورت پیوسته به‌عنوان یک توسعه‌دهنده رشد کنم و نقطه تلاقی فناوری، طراحی و هوش مصنوعی را کشف کنم."
+    ],
+    "en": [
+      "I have been exploring and working with technology since the age of 12. My journey started with curiosity about computers and gradually developed into an interest in web design, programming, artificial intelligence, and digital experiences.",
+      "I enjoy learning, experimenting, building creative projects, and turning ideas into functional digital products.",
+      "My goal is to continuously grow as a developer and explore the intersection of technology, design, and artificial intelligence."
+    ]
+  },
+  "identity": {
+    "fa": [
+      "دانشجوی علوم کامپیوتر",
+      "طراح وب",
+      "توسعه‌دهنده وردپرس",
+      "توسعه‌دهنده HTML و CSS",
+      "در حال یادگیری پایتون",
+      "علاقه‌مند به هوش مصنوعی و مهندسی پرامپت",
+      "طراح فیگما",
+      "علاقه‌مند به فناوری"
+    ],
+    "en": [
+      "Computer Science Student",
+      "Web Designer",
+      "WordPress Developer",
+      "HTML & CSS Developer",
+      "Python Learner",
+      "AI & Prompt Engineering Enthusiast",
+      "Figma Designer",
+      "Technology Enthusiast"
+    ]
+  },
+  "portrait": "",
+  "email": "ehssnlahory@gmail.com",
+  "phone": "09999492013",
+  "location": { "fa": "ایران", "en": "Iran" },
+  "socials": [
+    {
+      "id": "instagram",
+      "label": "Instagram",
+      "url": "https://www.instagram.com/ehsan_lahory/"
+    },
+    {
+      "id": "github",
+      "label": "GitHub",
+      "url": "https://github.com/egsanegsan36-lang/"
+    },
+    {
+      "id": "linkedin",
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/ehsan-rahro-591892456/"
+    },
+    {
+      "id": "email",
+      "label": "Email",
+      "url": "mailto:ehssnlahory@gmail.com"
+    }
+  ]
+}

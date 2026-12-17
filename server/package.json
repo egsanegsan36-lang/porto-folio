@@ -1,0 +1,17 @@
+{
+  "name": "ehsan-rahro-api",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Content API for the Ehsan Rahro portfolio (projects, site content, contact inbox).",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.7.0",
+    "express": "^4.21.2",
+    "multer": "^1.4.5-lts.1"
+  }
+}
