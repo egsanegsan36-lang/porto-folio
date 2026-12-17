@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200" width="1600" height="1200" role="img" aria-label="Veloce editorial commerce cover">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0c261e"/><stop offset="1" stop-color="#071a14"/></linearGradient>
+<radialGradient id="glow" cx="0.7" cy="0.2" r="0.7"><stop offset="0" stop-color="#ffb81c" stop-opacity="0.35"/><stop offset="1" stop-color="#ffb81c" stop-opacity="0"/></radialGradient></defs>
+<rect width="1600" height="1200" fill="url(#g)"/><rect width="1600" height="1200" fill="url(#glow)"/>
+
+    <circle cx="1120" cy="470" r="300" fill="#ffb81c" fill-opacity="0.92"/>
+    <circle cx="1120" cy="470" r="300" fill="none" stroke="#f6f1e7" stroke-opacity="0.35" stroke-width="2"/>
+    <path d="M120 980 L1480 300" stroke="#f6f1e7" stroke-opacity="0.18" stroke-width="2"/>
+    <path d="M120 1080 L1480 400" stroke="#f6f1e7" stroke-opacity="0.12" stroke-width="2"/>
+    <rect x="150" y="170" width="470" height="8" fill="#f6f1e7" fill-opacity="0.5"/>
+    <text x="148" y="900" font-family="Helvetica,Arial,sans-serif" font-size="300" font-weight="bold" letter-spacing="-12" fill="#f6f1e7" fill-opacity="0.9">01</text>
+    <text x="160" y="1010" font-family="Helvetica,Arial,sans-serif" font-size="34" letter-spacing="12" fill="#f6f1e7" fill-opacity="0.65">EDITORIAL COMMERCE</text>
+  </svg>

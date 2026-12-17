@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200" width="1600" height="1200" role="img" aria-label="WordPress studio template cover">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0c261e"/><stop offset="1" stop-color="#071a14"/></linearGradient>
+<radialGradient id="glow" cx="0.7" cy="0.2" r="0.7"><stop offset="0" stop-color="#ffb81c" stop-opacity="0.35"/><stop offset="1" stop-color="#ffb81c" stop-opacity="0"/></radialGradient></defs>
+<rect width="1600" height="1200" fill="url(#g)"/><rect width="1600" height="1200" fill="url(#glow)"/>
+
+    <rect x="150" y="180" width="560" height="360" rx="18" fill="#f6f1e7" fill-opacity="0.94"/>
+    <rect x="190" y="230" width="200" height="14" rx="7" fill="#0a2920" fill-opacity="0.7"/>
+    <rect x="190" y="270" width="420" height="10" rx="5" fill="#0a2920" fill-opacity="0.3"/>
+    <rect x="190" y="292" width="360" height="10" rx="5" fill="#0a2920" fill-opacity="0.3"/>
+    <rect x="190" y="340" width="150" height="44" rx="22" fill="#ffb81c"/>
+    <rect x="770" y="300" width="560" height="360" rx="18" fill="#f6f1e7" fill-opacity="0.16" stroke="#f6f1e7" stroke-opacity="0.3"/>
+    <rect x="810" y="350" width="200" height="14" rx="7" fill="#f6f1e7" fill-opacity="0.5"/>
+    <rect x="810" y="390" width="420" height="10" rx="5" fill="#f6f1e7" fill-opacity="0.2"/>
+    <rect x="810" y="412" width="360" height="10" rx="5" fill="#f6f1e7" fill-opacity="0.2"/>
+    <text x="150" y="950" font-family="Helvetica,Arial,sans-serif" font-size="280" font-weight="bold" letter-spacing="-12" fill="#f6f1e7" fill-opacity="0.9">02</text>
+    <text x="160" y="1050" font-family="Helvetica,Arial,sans-serif" font-size="34" letter-spacing="12" fill="#f6f1e7" fill-opacity="0.65">WORDPRESS STUDIO</text>
+  </svg>
