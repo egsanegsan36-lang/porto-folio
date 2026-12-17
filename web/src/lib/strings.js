@@ -49,6 +49,7 @@ export const strings = {
     'hero.portraitEmpty': 'تصویر پرتره',
     'hero.roleLabel': 'نقش',
     'hero.index': 'پورتفولیو ۱۴۰۴',
+    'hero.tools': 'ابزارها و تکنولوژی‌ها',
 
     'section.about.eyebrow': 'درباره من',
     'section.about.title': 'مسیر من در دنیای فناوری',
@@ -194,6 +195,7 @@ export const strings = {
     'hero.portraitEmpty': 'Portrait',
     'hero.roleLabel': 'Role',
     'hero.index': 'Portfolio — 2026',
+    'hero.tools': 'Tools & technologies',
 
     'section.about.eyebrow': 'About me',
     'section.about.title': 'A Journey Through Technology.',

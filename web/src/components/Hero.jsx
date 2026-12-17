@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { useI18n } from '../lib/i18n.jsx';
 import { useContent } from '../lib/content.jsx';
 import { Portrait } from './Portrait.jsx';
+import { TechStrip } from './TechStrip.jsx';
 import { ActionLink, Marquee, Pill } from './ui.jsx';
 import { ArrowUpRight, Download, socialIcon } from './Icons.jsx';
 
@@ -83,6 +84,8 @@ export function Hero() {
             <Download />
           </ActionLink>
         </div>
+
+        <TechStrip />
 
         <div className="hero__meta">
           <ul className="hero__socials" aria-label={t('contact.social')}>
