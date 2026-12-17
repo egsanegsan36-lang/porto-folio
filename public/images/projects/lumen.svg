@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200" width="1600" height="1200" role="img" aria-label="Lumen landing study cover">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0c261e"/><stop offset="1" stop-color="#071a14"/></linearGradient>
+<radialGradient id="glow" cx="0.7" cy="0.2" r="0.7"><stop offset="0" stop-color="#ffb81c" stop-opacity="0.35"/><stop offset="1" stop-color="#ffb81c" stop-opacity="0"/></radialGradient></defs>
+<rect width="1600" height="1200" fill="url(#g)"/><rect width="1600" height="1200" fill="url(#glow)"/>
+
+    <path d="M300 900 L300 520 A300 300 0 0 1 900 520 L900 900 Z" fill="#ffb81c" fill-opacity="0.9"/>
+    <path d="M560 900 L560 600 A170 170 0 0 1 900 600 L900 900 Z" fill="#071a14" fill-opacity="0.92"/>
+    <path d="M980 900 L980 640 A230 230 0 0 1 1440 640 L1440 900 Z" fill="#f6f1e7" fill-opacity="0.14" stroke="#f6f1e7" stroke-opacity="0.35" stroke-width="2"/>
+    <text x="150" y="950" font-family="Helvetica,Arial,sans-serif" font-size="280" font-weight="bold" letter-spacing="-12" fill="#f6f1e7" fill-opacity="0.9">06</text>
+    <text x="160" y="1050" font-family="Helvetica,Arial,sans-serif" font-size="34" letter-spacing="12" fill="#f6f1e7" fill-opacity="0.65">LANDING STUDY</text>
+  </svg>

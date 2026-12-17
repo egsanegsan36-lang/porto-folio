@@ -1,0 +1,18 @@
+{
+  "previewPort": 3000,
+  "healthPath": "/api/health",
+  "startCommand": "docker compose -f docker-compose.base44.yml up -d",
+  "secrets": [
+    {
+      "name": "ADMIN_PASSWORD",
+      "description": "Password for the private portfolio studio at /fa/admin. A development default is committed in .env.base44-defaults; replace it with your own before sharing the site.",
+      "requiredAtBoot": true
+    },
+    {
+      "name": "AUTH_SECRET",
+      "description": "Signing secret for studio session cookies. A development placeholder is generated automatically; set a long random value for production.",
+      "requiredAtBoot": true,
+      "generatedForDevelopment": true
+    }
+  ]
+}

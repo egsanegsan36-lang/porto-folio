@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200" width="1600" height="1200" role="img" aria-label="Python notes cover">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0c261e"/><stop offset="1" stop-color="#071a14"/></linearGradient>
+<radialGradient id="glow" cx="0.7" cy="0.2" r="0.7"><stop offset="0" stop-color="#ffb81c" stop-opacity="0.35"/><stop offset="1" stop-color="#ffb81c" stop-opacity="0"/></radialGradient></defs>
+<rect width="1600" height="1200" fill="url(#g)"/><rect width="1600" height="1200" fill="url(#glow)"/>
+
+    <g fill="#f6f1e7">
+      <rect x="150" y="240" width="900" height="22" rx="11" fill-opacity="0.85"/>
+      <rect x="150" y="300" width="640" height="14" rx="7" fill-opacity="0.35"/>
+      <rect x="150" y="338" width="760" height="14" rx="7" fill-opacity="0.35"/>
+      <rect x="150" y="376" width="520" height="14" rx="7" fill-opacity="0.35"/>
+      <rect x="150" y="470" width="820" height="22" rx="11" fill-opacity="0.6"/>
+      <rect x="150" y="530" width="700" height="14" rx="7" fill-opacity="0.3"/>
+      <rect x="150" y="568" width="430" height="14" rx="7" fill-opacity="0.3"/>
+    </g>
+    <rect x="1120" y="240" width="330" height="330" rx="24" fill="#ffb81c"/>
+    <path d="M1160 400 L1240 470 L1420 320" fill="none" stroke="#0a2920" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="150" y="950" font-family="Helvetica,Arial,sans-serif" font-size="280" font-weight="bold" letter-spacing="-12" fill="#f6f1e7" fill-opacity="0.9">05</text>
+    <text x="160" y="1050" font-family="Helvetica,Arial,sans-serif" font-size="34" letter-spacing="12" fill="#f6f1e7" fill-opacity="0.65">PYTHON NOTES</text>
+  </svg>

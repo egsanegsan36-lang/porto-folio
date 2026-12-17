@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200" width="1600" height="1200" role="img" aria-label="Prompt lab cover">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0c261e"/><stop offset="1" stop-color="#071a14"/></linearGradient>
+<radialGradient id="glow" cx="0.7" cy="0.2" r="0.7"><stop offset="0" stop-color="#ffb81c" stop-opacity="0.35"/><stop offset="1" stop-color="#ffb81c" stop-opacity="0"/></radialGradient></defs>
+<rect width="1600" height="1200" fill="url(#g)"/><rect width="1600" height="1200" fill="url(#glow)"/>
+
+    <g fill="none" stroke="#ffb81c">
+      <circle cx="1050" cy="560" r="120" stroke-width="3" stroke-opacity="0.95"/>
+      <circle cx="1050" cy="560" r="200" stroke-width="2" stroke-opacity="0.6"/>
+      <circle cx="1050" cy="560" r="290" stroke-width="2" stroke-opacity="0.4"/>
+      <circle cx="1050" cy="560" r="380" stroke-width="2" stroke-opacity="0.25"/>
+      <circle cx="1050" cy="560" r="470" stroke-width="2" stroke-opacity="0.15"/>
+    </g>
+    <circle cx="1050" cy="560" r="46" fill="#f6f1e7"/>
+    <rect x="150" y="230" width="4" height="300" fill="#ffb81c"/>
+    <text x="150" y="950" font-family="Helvetica,Arial,sans-serif" font-size="280" font-weight="bold" letter-spacing="-12" fill="#f6f1e7" fill-opacity="0.9">04</text>
+    <text x="160" y="1050" font-family="Helvetica,Arial,sans-serif" font-size="34" letter-spacing="12" fill="#f6f1e7" fill-opacity="0.65">PROMPT LAB</text>
+  </svg>
