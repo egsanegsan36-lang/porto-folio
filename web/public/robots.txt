@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /fa/admin
+Disallow: /en/admin
+
+Sitemap: /sitemap.xml

@@ -1,0 +1,14 @@
+[
+  {
+    "id": "ed-1",
+    "degree": { "fa": "علوم کامپیوتر", "en": "Computer Science" },
+    "institution": { "fa": "", "en": "" },
+    "start": "",
+    "end": "",
+    "status": { "fa": "در حال تحصیل", "en": "In progress" },
+    "description": {
+      "fa": "در حال تحصیل در رشته علوم کامپیوتر و یادگیری پیوسته در کنار آن؛ از مبانی برنامه‌نویسی تا طراحی رابط.",
+      "en": "Currently studying computer science while learning continuously alongside it, from programming fundamentals to interface design."
+    }
+  }
+]

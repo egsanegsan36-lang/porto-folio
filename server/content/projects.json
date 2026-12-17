@@ -1,0 +1,194 @@
+[
+  {
+    "id": "prj-aurora",
+    "slug": "aurora-editorial-portfolio",
+    "title": {
+      "fa": "اورورا — کانسپت پورتفولیو ادیتوریال",
+      "en": "Aurora — Editorial Portfolio Concept"
+    },
+    "category": "web-design",
+    "year": "2025",
+    "status": "concept",
+    "featured": true,
+    "demo": true,
+    "summary": {
+      "fa": "یک کانسپت پورتفولیو با تایپوگرافی بزرگ، گرید ادیتوریال و ریتم عمودی آرام.",
+      "en": "A portfolio concept built on oversized typography, an editorial grid and a calm vertical rhythm."
+    },
+    "description": {
+      "fa": [
+        "اورورا یک تمرین طراحی است: چطور می‌شود بدون تصویر و با تکیه بر تایپوگرافی و فضای خالی، یک صفحه شروع قدرتمند ساخت.",
+        "این کانسپت با HTML و CSS و بدون هیچ فریم‌ورکی ساخته شده و روی چیدمان واکنش‌گرا و خوانایی تمرکز دارد."
+      ],
+      "en": [
+        "Aurora is a design exercise: how far can typography and negative space carry a landing page without relying on imagery.",
+        "The concept is built with plain HTML and CSS, no framework, with a focus on responsive composition and reading comfort."
+      ]
+    },
+    "tech": ["HTML", "CSS", "CSS Grid", "Responsive Design"],
+    "liveUrl": "",
+    "repoUrl": "",
+    "cover": "",
+    "gallery": []
+  },
+  {
+    "id": "prj-nova",
+    "slug": "nova-commerce-ui-kit",
+    "title": {
+      "fa": "نوا — کیت رابط کاربری فروشگاه",
+      "en": "Nova — Commerce UI Kit"
+    },
+    "category": "uiux",
+    "year": "2025",
+    "status": "concept",
+    "featured": true,
+    "demo": true,
+    "summary": {
+      "fa": "کیت رابط کاربری برای فروشگاه آنلاین: کارت محصول، سبد خرید و مسیر پرداخت.",
+      "en": "A commerce interface kit covering product cards, cart and a short checkout path."
+    },
+    "description": {
+      "fa": [
+        "نوا یک تمرین طراحی محصول در فیگما است: ساختن اجزای تکرارشدنی برای یک فروشگاه آنلاین و کنار هم گذاشتن آن‌ها در قالب چند صفحه.",
+        "تمرکز اصلی روی سلسله‌مراتب اطلاعات، حالت‌های مختلف دکمه‌ها و طراحی برای صفحه‌های کوچک بوده است."
+      ],
+      "en": [
+        "Nova is a product design exercise in Figma: reusable commerce components assembled into a small set of screens.",
+        "The work focused on information hierarchy, button states and small-screen behaviour."
+      ]
+    },
+    "tech": ["Figma", "Wireframing", "UI/UX Design"],
+    "liveUrl": "",
+    "repoUrl": "",
+    "cover": "",
+    "gallery": []
+  },
+  {
+    "id": "prj-rahnama",
+    "slug": "rahnama-wordpress-landing",
+    "title": {
+      "fa": "راهنما — لندینگ وردپرسی",
+      "en": "Rahnama — WordPress Landing Page"
+    },
+    "category": "wordpress",
+    "year": "2025",
+    "status": "in-progress",
+    "featured": false,
+    "demo": true,
+    "summary": {
+      "fa": "لندینگ‌پیج ساده و سریع با وردپرس و المنتور برای معرفی یک خدمت.",
+      "en": "A fast, simple WordPress landing page built with Elementor to present a single service."
+    },
+    "description": {
+      "fa": [
+        "راهنما یک تمرین عملی با وردپرس است: ساختن یک صفحه فرود سبک، قابل ویرایش و سازگار با موبایل با استفاده از المنتور.",
+        "در این پروژه روی سرعت بارگذاری، فاصله‌گذاری منظم و یک مسیر روشن تا دکمه تماس تمرکز کردم."
+      ],
+      "en": [
+        "Rahnama is hands-on WordPress practice: a lightweight, editable, mobile-friendly landing page built with Elementor.",
+        "The work focused on load speed, consistent spacing and a clear path to the contact button."
+      ]
+    },
+    "tech": ["WordPress", "Elementor", "Website Design"],
+    "liveUrl": "",
+    "repoUrl": "",
+    "cover": "",
+    "gallery": []
+  },
+  {
+    "id": "prj-atelier",
+    "slug": "prompt-atelier",
+    "title": {
+      "fa": "کارگاه پرامپت — کتابخانه پرامپت هوش مصنوعی",
+      "en": "Prompt Atelier — AI Prompt Library"
+    },
+    "category": "ai",
+    "year": "2025",
+    "status": "concept",
+    "featured": true,
+    "demo": true,
+    "summary": {
+      "fa": "یک رابط کوچک برای دسته‌بندی، مقایسه و بازاستفاده از پرامپت‌های پرتکرار.",
+      "en": "A small interface for organising, comparing and reusing recurring prompts."
+    },
+    "description": {
+      "fa": [
+        "کارگاه پرامپت از یک نیاز شخصی شروع شد: نگه‌داشتن پرامپت‌هایی که جواب می‌دهند و فهمیدن این‌که چرا جواب می‌دهند.",
+        "این کانسپت ساختار پرامپت‌ها را به فیلدهای روشن تبدیل می‌کند تا مقایسه و بازنویسی ساده‌تر شود."
+      ],
+      "en": [
+        "Prompt Atelier started from a personal need: keeping the prompts that work and understanding why they work.",
+        "The concept turns prompt structure into clear fields so variations are easier to compare and rewrite."
+      ]
+    },
+    "tech": ["Prompt Engineering", "Python", "AI Tools"],
+    "liveUrl": "",
+    "repoUrl": "",
+    "cover": "",
+    "gallery": []
+  },
+  {
+    "id": "prj-grid",
+    "slug": "grid-studies",
+    "title": {
+      "fa": "مطالعات گرید — آزمایش‌های چیدمان واکنش‌گرا",
+      "en": "Grid Studies — Responsive Layout Experiments"
+    },
+    "category": "frontend",
+    "year": "2024",
+    "status": "concept",
+    "featured": false,
+    "demo": true,
+    "summary": {
+      "fa": "مجموعه‌ای از آزمایش‌های کوچک با CSS Grid و Flexbox برای چیدمان‌های غیرمعمول.",
+      "en": "A set of small CSS Grid and Flexbox experiments for unusual layouts."
+    },
+    "description": {
+      "fa": [
+        "مطالعات گرید یک دفتر تمرین است: چیدمان‌هایی که با گرید ساده‌تر از حد انتظار ساخته می‌شوند و در صفحه‌های کوچک هم می‌شکنند.",
+        "هر آزمایش یک صفحه مستقل است و روی یک نکته مشخص تمرکز دارد."
+      ],
+      "en": [
+        "Grid Studies is a practice notebook: layouts that turn out simpler with Grid than expected, and that still hold up on small screens.",
+        "Each study is a single page focused on one specific idea."
+      ]
+    },
+    "tech": ["CSS Grid", "Flexbox", "HTML", "CSS"],
+    "liveUrl": "",
+    "repoUrl": "",
+    "cover": "",
+    "gallery": []
+  },
+  {
+    "id": "prj-terminal",
+    "slug": "terminal-notes",
+    "title": {
+      "fa": "یادداشت‌های ترمینال — دفتر یادگیری پایتون",
+      "en": "Terminal Notes — Python Learning Log"
+    },
+    "category": "python",
+    "year": "2024",
+    "status": "concept",
+    "featured": false,
+    "demo": true,
+    "summary": {
+      "fa": "تمرین‌های پایتون و ابزارهای کوچکی که در مسیر یادگیری نوشته‌ام.",
+      "en": "Python exercises and small tools written along the learning path."
+    },
+    "description": {
+      "fa": [
+        "یادداشت‌های ترمینال جایی است که تمرین‌های پایتون را نگه می‌دارم: از اسکریپت‌های ساده تا کار با فایل و داده.",
+        "هدف این مجموعه ساختن عادت نوشتن کد و مستند کردن چیزی است که یاد می‌گیرم."
+      ],
+      "en": [
+        "Terminal Notes is where I keep Python exercises: from small scripts to working with files and data.",
+        "The goal is to build the habit of writing code and documenting what I learn."
+      ]
+    },
+    "tech": ["Python", "JavaScript Fundamentals"],
+    "liveUrl": "",
+    "repoUrl": "",
+    "cover": "",
+    "gallery": []
+  }
+]

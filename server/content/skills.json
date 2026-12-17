@@ -1,0 +1,24 @@
+[
+  { "id": "sk-html", "group": "web", "label": { "fa": "HTML", "en": "HTML" }, "level": "comfortable" },
+  { "id": "sk-css", "group": "web", "label": { "fa": "CSS", "en": "CSS" }, "level": "comfortable" },
+  { "id": "sk-responsive", "group": "web", "label": { "fa": "طراحی واکنش‌گرا", "en": "Responsive Design" }, "level": "comfortable" },
+  { "id": "sk-grid", "group": "web", "label": { "fa": "CSS Grid", "en": "CSS Grid" }, "level": "comfortable" },
+  { "id": "sk-flex", "group": "web", "label": { "fa": "Flexbox", "en": "Flexbox" }, "level": "comfortable" },
+  { "id": "sk-js", "group": "web", "label": { "fa": "JavaScript", "en": "JavaScript" }, "level": "learning" },
+
+  { "id": "sk-python", "group": "programming", "label": { "fa": "پایتون", "en": "Python" }, "level": "learning" },
+  { "id": "sk-jsf", "group": "programming", "label": { "fa": "مبانی JavaScript", "en": "JavaScript Fundamentals" }, "level": "learning" },
+
+  { "id": "sk-wp", "group": "wordpress", "label": { "fa": "وردپرس", "en": "WordPress" }, "level": "comfortable" },
+  { "id": "sk-elementor", "group": "wordpress", "label": { "fa": "المنتور", "en": "Elementor" }, "level": "comfortable" },
+  { "id": "sk-webdesign", "group": "wordpress", "label": { "fa": "طراحی سایت", "en": "Website Design" }, "level": "comfortable" },
+
+  { "id": "sk-ai", "group": "ai", "label": { "fa": "هوش مصنوعی", "en": "Artificial Intelligence" }, "level": "exploring" },
+  { "id": "sk-prompt", "group": "ai", "label": { "fa": "مهندسی پرامپت", "en": "Prompt Engineering" }, "level": "learning" },
+  { "id": "sk-aitools", "group": "ai", "label": { "fa": "ابزارهای هوش مصنوعی", "en": "AI Tools" }, "level": "comfortable" },
+
+  { "id": "sk-figma", "group": "design", "label": { "fa": "فیگما", "en": "Figma" }, "level": "comfortable" },
+  { "id": "sk-uiux", "group": "design", "label": { "fa": "طراحی رابط و تجربه کاربری", "en": "UI/UX Design" }, "level": "learning" },
+  { "id": "sk-wire", "group": "design", "label": { "fa": "وایرفریم", "en": "Wireframing" }, "level": "learning" },
+  { "id": "sk-visual", "group": "design", "label": { "fa": "طراحی بصری", "en": "Visual Design" }, "level": "comfortable" }
+]

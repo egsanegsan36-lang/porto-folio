@@ -1,0 +1,42 @@
+[
+  {
+    "id": "ps-1",
+    "title": { "fa": "کشف", "en": "Discover" },
+    "text": {
+      "fa": "درک مسئله، شناخت مخاطب و روشن کردن این‌که در پایان چه چیزی باید وجود داشته باشد.",
+      "en": "Understanding the problem, the audience, and what should exist at the end of the work."
+    }
+  },
+  {
+    "id": "ps-2",
+    "title": { "fa": "پژوهش", "en": "Research" },
+    "text": {
+      "fa": "جست‌وجوی ایده‌ها، مرور نمونه‌های مشابه و پیدا کردن مسیرهایی که واقعاً جواب می‌دهند.",
+      "en": "Looking for ideas, studying comparable work, and finding the paths that actually hold up."
+    }
+  },
+  {
+    "id": "ps-3",
+    "title": { "fa": "طراحی", "en": "Design" },
+    "text": {
+      "fa": "ساختن مفهوم بصری، تعریف سلسله‌مراتب و آزمودن تجربه کاربر پیش از نوشتن کد.",
+      "en": "Building the visual concept, defining hierarchy, and testing the experience before writing code."
+    }
+  },
+  {
+    "id": "ps-4",
+    "title": { "fa": "توسعه", "en": "Develop" },
+    "text": {
+      "fa": "تبدیل طراحی به یک محصول واقعی و کارآمد؛ تمیز، سریع و سازگار با صفحه‌های کوچک.",
+      "en": "Turning the design into a real, working product — clean, fast and comfortable on small screens."
+    }
+  },
+  {
+    "id": "ps-5",
+    "title": { "fa": "بهبود", "en": "Improve" },
+    "text": {
+      "fa": "آزمایش، اصلاح جزئیات و بهینه‌سازی تا وقتی که نتیجه ساده و درست به نظر برسد.",
+      "en": "Testing, refining the details and optimising until the result feels simple and right."
+    }
+  }
+]

@@ -1,0 +1,12 @@
+[
+  {
+    "id": "ex-1",
+    "role": { "fa": "یادگیری خودآموز فناوری", "en": "Self-directed technology learning" },
+    "org": { "fa": "مستقل", "en": "Independent" },
+    "period": { "fa": "از ۱۲ سالگی تا امروز", "en": "Age 12 — Present" },
+    "description": {
+      "fa": "مسیر یادگیری من از کنجکاوی شخصی شروع شده است: ساختن پروژه‌های کوچک، خواندن مستندات، آزمودن ابزارهای جدید و اصلاح کار تا زمانی که درست انجام شود.",
+      "en": "My path started from personal curiosity: building small projects, reading documentation, trying new tools and iterating until the work is right."
+    }
+  }
+]

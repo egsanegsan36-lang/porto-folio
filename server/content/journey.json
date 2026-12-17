@@ -1,0 +1,56 @@
+[
+  {
+    "id": "jr-1",
+    "stage": { "fa": "۱۲ سالگی", "en": "Age 12" },
+    "title": { "fa": "اولین قدم‌ها در فناوری", "en": "First steps into technology" },
+    "text": {
+      "fa": "همه‌چیز با کنجکاوی درباره این شروع شد که کامپیوترها چطور کار می‌کنند.",
+      "en": "It started with curiosity about how computers actually work."
+    }
+  },
+  {
+    "id": "jr-2",
+    "stage": { "fa": "یادگیری", "en": "Learning" },
+    "title": { "fa": "کشف کامپیوتر و ابزارهای دیجیتال", "en": "Exploring computers and digital tools" },
+    "text": {
+      "fa": "سال‌ها آزمون و خطا، نصب و تنظیم نرم‌افزارها و ساختن اولین فایل‌های شخصی.",
+      "en": "Years of trial and error, installing and tuning software, and building a first personal space on the machine."
+    }
+  },
+  {
+    "id": "jr-3",
+    "stage": { "fa": "طراحی وب", "en": "Web Design" },
+    "title": { "fa": "یادگیری HTML، CSS و طراحی واکنش‌گرا", "en": "Learning HTML, CSS and responsive design" },
+    "text": {
+      "fa": "از صفحه‌های ساده به چیدمان‌های واکنش‌گرا رسیدم و فهمیدم طراحی و کد یک کار واحد است.",
+      "en": "From simple pages to responsive layouts — and the realisation that design and code are one craft."
+    }
+  },
+  {
+    "id": "jr-4",
+    "stage": { "fa": "برنامه‌نویسی", "en": "Programming" },
+    "title": { "fa": "کشف پایتون و JavaScript", "en": "Exploring Python and JavaScript" },
+    "text": {
+      "fa": "منطق برنامه‌نویسی را با پایتون تمرین کردم و همان ایده‌ها را در مرورگر با JavaScript آزمودم.",
+      "en": "Practising programming logic in Python, then testing the same ideas in the browser with JavaScript."
+    }
+  },
+  {
+    "id": "jr-5",
+    "stage": { "fa": "توسعه خلاق", "en": "Creative Development" },
+    "title": { "fa": "کار با فیگما و محصولات دیجیتال", "en": "Working with Figma and digital products" },
+    "text": {
+      "fa": "ایده را اول در فیگما می‌سازم، بعد به رابط واقعی تبدیل می‌کنم و تا رسیدن به نتیجه اصلاح می‌کنم.",
+      "en": "Ideas take shape in Figma first, then become a real interface that gets refined until it feels right."
+    }
+  },
+  {
+    "id": "jr-6",
+    "stage": { "fa": "هوش مصنوعی", "en": "AI Exploration" },
+    "title": { "fa": "کشف ابزارهای هوش مصنوعی و مهندسی پرامپت", "en": "Exploring AI tools and prompt engineering" },
+    "text": {
+      "fa": "در حال یادگیری این‌که چطور می‌توان هوش مصنوعی را به بخشی طبیعی از روند طراحی و ساخت تبدیل کرد.",
+      "en": "Learning how AI can become a natural part of the way things are designed and built."
+    }
+  }
+]
